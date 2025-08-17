@@ -1,0 +1,88 @@
+11:36:44.448 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:33)oggger - **** Staring of the Test Cases ****
+11:36:47.346 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:40)oggger - After Click on the registration
+11:36:48.988 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:57)oggger - Expected validation message should come
+11:36:49.140 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:66)oggger - **** test cases got finished ****
+11:44:37.363 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:33)oggger - **** Staring of the Test Cases ****
+11:44:40.638 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:40)oggger - After Click on the registration
+11:44:42.479 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:57)oggger - Expected validation message should come
+11:45:44.234 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:33)oggger - **** Staring of the Test Cases ****
+11:45:47.069 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:40)oggger - After Click on the registration
+11:45:48.562 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:57)oggger - Expected validation message should come
+11:55:04.094 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:33)oggger - **** Staring of the Test Cases ****
+11:55:07.075 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:40)oggger - After Click on the registration
+11:55:08.900 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:57)oggger - Expected validation message should come
+12:27:10.126 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:33)oggger - **** Staring of the Test Cases ****
+12:27:13.067 [main] ERROR testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:40)oggger - After Click on the registration
+12:27:14.886 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:57)oggger - Expected validation message should come
+17:29:55.636 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:33)oggger - **** Staring of the Test Cases ****
+17:29:58.419 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:40)oggger - After Click on the registration
+17:30:00.530 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:57)oggger - Expected validation message should come
+00:05:31.511 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:33)oggger - **** Staring of the Test Cases ****
+00:05:34.527 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:40)oggger - After Click on the registration
+00:05:38.409 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:57)oggger - Expected validation message should come
+00:45:00.983 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:33)oggger - **** Staring of the Test Cases ****
+00:45:03.590 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:40)oggger - After Click on the registration
+00:45:04.689 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:57)oggger - Expected validation message should come
+11:43:10.854 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:34)oggger - **** Staring of the Test Cases ****
+11:43:13.607 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:41)oggger - After Click on the registration
+11:43:15.347 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:58)oggger - Expected validation message should come
+10:54:22.268 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+10:54:25.690 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+10:54:27.509 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+11:07:24.701 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+11:07:27.442 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+11:07:29.256 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+00:40:26.553 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+00:40:30.151 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+00:40:32.712 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+00:48:59.222 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+00:49:01.929 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+00:49:03.811 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+10:13:00.609 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+10:13:03.294 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+10:13:05.276 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+23:54:32.433 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+23:54:35.223 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+23:54:37.024 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+01:01:18.294 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+01:01:20.996 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+01:01:23.501 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+01:10:59.727 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+01:11:02.524 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+01:11:04.985 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+11:50:44.874 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+11:50:48.175 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+11:50:51.632 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+12:12:23.248 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+12:12:26.092 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+12:12:28.021 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+00:52:59.431 [main] WARN  org.testng.log4testng.Logger.warn(Logger.java:133)oggger - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\okiam\eclipse-workspace\OpenCart_framenworkNEW01\testng.xml] otherwise TestNG may fail or not work as expected.
+00:52:59.736 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\okiam\eclipse-workspace\OpenCart_framenworkNEW01\testng.xml
+
+00:53:08.065 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+00:53:10.820 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+00:53:12.554 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+13:27:03.363 [main] WARN  org.testng.log4testng.Logger.warn(Logger.java:133)oggger - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\okiam\eclipse-workspace\OpenCart_framenworkNEW01\testng.xml] otherwise TestNG may fail or not work as expected.
+13:27:03.609 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\okiam\eclipse-workspace\OpenCart_framenworkNEW01\testng.xml
+
+13:27:13.841 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+13:27:16.522 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+13:27:17.557 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+13:38:20.572 [main] WARN  org.testng.log4testng.Logger.warn(Logger.java:133)oggger - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\okiam\eclipse-workspace\OpenCart_framenworkNEW01\testng.xml] otherwise TestNG may fail or not work as expected.
+13:38:27.921 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+13:38:30.593 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+13:38:31.702 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+13:40:12.031 [main] WARN  org.testng.log4testng.Logger.warn(Logger.java:133)oggger - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\okiam\eclipse-workspace\OpenCart_framenworkNEW01\testng.xml] otherwise TestNG may fail or not work as expected.
+13:40:17.919 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+13:40:20.533 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+13:40:21.774 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+01:41:26.986 [main] WARN  org.testng.log4testng.Logger.warn(Logger.java:133)oggger - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\okiam\eclipse-workspace\OpenCart_framenworkNEW01\testng.xml] otherwise TestNG may fail or not work as expected.
+01:41:35.748 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+01:41:38.429 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+01:41:40.211 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come
+02:10:33.424 [main] WARN  org.testng.log4testng.Logger.warn(Logger.java:133)oggger - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\okiam\eclipse-workspace\OpenCart_framenworkNEW01\testng.xml] otherwise TestNG may fail or not work as expected.
+02:10:40.379 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:35)oggger - **** Staring of the Test Cases ****
+02:10:43.219 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:42)oggger - After Click on the registration
+02:10:45.665 [main] INFO  testcases.TC001_AccountRehistration.verify_AccountRegistration(TC001_AccountRehistration.java:61)oggger - Expected validation message should come

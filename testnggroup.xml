@@ -1,0 +1,28 @@
+
+<suite name="Suite">
+
+<groups>
+
+<run>
+
+<include name ="Master"/>
+
+
+</run>
+
+</groups>
+
+<listeners>
+<listener class-name ="utilities.ExtentReportManager" />
+
+
+</listeners>
+
+  <test thread-count="5" name="Test">
+  
+    <classes>
+      <class name="testcases.TC001_AccountRehistration"/>
+      <class name="testcases.LoginTest"/>
+    </classes>
+  </test>  
+</suite>
